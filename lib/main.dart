@@ -8,7 +8,7 @@ import 'package:flutter_project3/widgets/header.dart';
 void main() async {
   // Ensure Flutter bindings are initialized
   WidgetsFlutterBinding.ensureInitialized();
-
+ 
   // Initialize Supabase BEFORE running the app
   await Supabase.initialize(
     url: 'https://xakbfanscyjlzwmdzabj.supabase.co', // Replace with your Supabase URL
